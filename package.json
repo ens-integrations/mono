@@ -41,6 +41,7 @@
     "@types/react": "17.0.39",
     "@types/react-dom": "17.0.6",
     "@float-capital/float-subgraph-uncrashable": "0.0.0-alpha.6",
+    "@ensdomains/ethers-patch-v5@^0.0.5": "patch:@ensdomains/ethers-patch-v5@npm%3A0.0.5#./.yarn/patches/@ensdomains-ethers-patch-v5-npm-0.0.5.patch",
     "hardhat-deploy@^0.11.14": "patch:hardhat-deploy@npm%3A0.11.22#./.yarn/patches/hardhat-deploy-npm-0.11.22-0e28661e12.patch"
   },
   "packageManager": "yarn@3.3.0"

@@ -20,6 +20,7 @@
   "dependencies": {
     "@apollo/client": "^3.5.10",
     "@download/blockies": "^1.0.3",
+    "@ensdomains/ethers-patch-v5": "^0.0.5",
     "@floating-ui/react": "^0.19.1",
     "@goldfinch-eng/utils": "workspace:*",
     "@habx/apollo-multi-endpoint-link": "^2.7.0",
