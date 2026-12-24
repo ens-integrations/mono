@@ -1,0 +1,25 @@
+diff --git a/dist/index.js b/dist/index.js
+index 14883fe2..4318b7f8 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -14,7 +14,7 @@ import {
+   keccak256,
+   Logger,
+   toUtf8Bytes
+-} from "ethers/lib/utils";
++} from "ethers/lib/utils.js";
+ 
+ // ../../src/shared.ts
+ var UR_PROXY = "0xeEeEEEeE14D718C2B47D9923Deab1335E144EeEe";
+@@ -79,11 +79,6 @@ if (!providers.BaseProvider.prototype.getResolverOld) {
+     Logger.prototype.makeError = makeError;
+   }
+   const ABI = new Interface(ABI_FRAGMENTS);
+-  Object.defineProperties(utils, {
+-    dnsEncode: { value: dnsEncode },
+-    namehash: { value: namehash },
+-    ensNormalize: { value: ens_normalize }
+-  });
+   const { getResolver, resolveName, lookupAddress } = providers.BaseProvider.prototype;
+   providers.BaseProvider.prototype.getResolverOld = getResolver;
+   providers.BaseProvider.prototype.getResolver = async function(name) {

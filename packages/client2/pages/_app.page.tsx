@@ -1,5 +1,7 @@
 import "react-toastify/dist/ReactToastify.min.css";
 import "../styles/globals.css";
+// Makes ethers v5 (and wagmi, which uses it) resolve ENS names through the Universal Resolver, as ENSv2 requires
+import "@ensdomains/ethers-patch-v5";
 import { ApolloProvider } from "@apollo/client";
 import type { NextPage } from "next";
 import type { AppProps } from "next/app";
